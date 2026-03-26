@@ -34,9 +34,9 @@
 
 ## 📊 GitHub Stats
 
-![Anand's GitHub stats](https://github-readme-stats.vercel.app/api?username=anandkrgupta-dev&show_icons=true&theme=tokyonight)
+![Anand's GitHub stats](https://github-readme-stats.vercel.app/api?username=anandkgupta-dev&show_icons=true&theme=tokyonight)
 
-![GitHub Streak](https://streak-stats.demolab.com?user=anandkrgupta-dev&theme=tokyonight)
+![GitHub Streak](https://streak-stats.demolab.com?user=anandkgupta-dev&theme=tokyonight)
 
 ---
 
