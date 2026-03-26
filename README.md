@@ -26,9 +26,23 @@
 
 ## 📌 Featured Projects
 
-* 🔹 Air Quality Prediction (Machine Learning)
-* 🔹 EcoSphere (Environment Awareness Website)
-* 🔹 Student Performance Predictor
+### 🔹 Air Quality Prediction (Machine Learning)
+- Built ML model using Random Forest to predict air quality (Good/Moderate/Poor)
+- Used dataset with PM2.5, NO₂, temperature
+- Achieved ~86% accuracy
+
+### 🔹 EcoSphere (Environment Awareness Website)
+- Developed responsive website using HTML, CSS
+- Focused on spreading awareness about environmental issues
+- Clean UI with informative sections
+
+### 🔹 Student Performance Predictor
+- Built ML model to predict student performance
+- Performed data preprocessing and model training
+
+### 🔹 MERN Stack Project (In Progress 🚧)
+- Building full-stack web application using MongoDB, Express, React, Node.js
+- Implementing authentication, API integration, and responsive UIr
 
 ---
 
